@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DocForge — Analysis Results</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="results-page">
+
+  <div class="scan-lines"></div>
+
+  <header class="site-header">
+    <div class="logo">
+      <span class="logo-icon">⬡</span>
+      <span class="logo-text">DOC<strong>FORGE</strong></span>
+    </div>
+    <nav class="header-nav">
+      <a href="index.html" class="btn-back">← New Analysis</a>
+    </nav>
+  </header>
+
+  <main class="results-main">
+
+    <!-- Risk Banner -->
+    <div class="risk-banner" id="riskBanner">
+      <div class="risk-icon" id="riskIcon">●</div>
+      <div class="risk-content">
+        <div class="risk-level-label">Risk Level</div>
+        <div class="risk-level-text" id="riskLevelText">—</div>
+      </div>
+      <div class="risk-score-block">
+        <div class="risk-score-label">Final Score</div>
+        <div class="risk-score-num" id="riskScoreNum">—</div>
+      </div>
+      <div class="risk-meta" id="riskMeta">—</div>
+    </div>
+
+    <div class="results-layout">
+
+      <!-- LEFT: Document Viewer -->
+      <aside class="doc-viewer-panel">
+        <div class="panel-header">
+          <span class="panel-title">Document Forensic View</span>
+          <div class="viewer-controls">
+            <button class="view-btn active" id="btnOverlay">Overlay</button>
+            <button class="view-btn" id="btnClean">Clean</button>
+          </div>
+        </div>
+        <div class="canvas-wrap" id="canvasWrap">
+          <canvas id="docCanvas"></canvas>
+          <div class="canvas-loader" id="canvasLoader">
+            <div class="spinner"></div>
+            <p>Loading document...</p>
+          </div>
+        </div>
+        <div class="region-legend" id="regionLegend">
+          <div class="legend-item"><span class="leg-dot high"></span> High Risk</div>
+          <div class="legend-item"><span class="leg-dot med"></span> Medium Risk</div>
+          <div class="legend-item"><span class="leg-dot low"></span> Low / Info</div>
+        </div>
+      </aside>
+
+      <!-- RIGHT: Analysis Panel -->
+      <section class="analysis-panel">
+
+        <!-- Score Breakdown -->
+        <div class="result-card">
+          <h2 class="card-title">Score Breakdown</h2>
+          <div class="scores-grid">
+            <div class="score-item">
+              <div class="score-label">Image Forensics</div>
+              <div class="score-bar-wrap">
+                <div class="score-bar" id="barImage" style="width:0%"></div>
+              </div>
+              <div class="score-val" id="valImage">—</div>
+            </div>
+            <div class="score-item">
+              <div class="score-label">Text Analysis</div>
+              <div class="score-bar-wrap">
+                <div class="score-bar" id="barText" style="width:0%"></div>
+              </div>
+              <div class="score-val" id="valText">—</div>
+            </div>
+            <div class="score-item">
+              <div class="score-label">Rule Engine</div>
+              <div class="score-bar-wrap">
+                <div class="score-bar" id="barRule" style="width:0%"></div>
+              </div>
+              <div class="score-val" id="valRule">—</div>
+            </div>
+            <div class="score-item final">
+              <div class="score-label">Final Score</div>
+              <div class="score-bar-wrap">
+                <div class="score-bar final" id="barFinal" style="width:0%"></div>
+              </div>
+              <div class="score-val" id="valFinal">—</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Explanations -->
+        <div class="result-card">
+          <h2 class="card-title">Findings & Explanations</h2>
+          <div class="explanations-list" id="explanationsList">
+            <div class="loading-placeholder">Loading findings...</div>
+          </div>
+        </div>
+
+        <!-- Suspicious Regions -->
+        <div class="result-card">
+          <h2 class="card-title">Suspicious Regions</h2>
+          <div class="regions-list" id="regionsList">
+            <div class="loading-placeholder">Loading regions...</div>
+          </div>
+        </div>
+
+        <!-- Extracted Text -->
+        <div class="result-card">
+          <h2 class="card-title">Extracted Text (OCR)</h2>
+          <div class="text-results" id="textResults">
+            <div class="loading-placeholder">Loading OCR output...</div>
+          </div>
+        </div>
+
+        <!-- Actions -->
+        <div class="result-actions">
+          <button class="btn-action primary" id="btnDownloadReport">⬇ Download Report</button>
+          <button class="btn-action" id="btnDownloadJSON">{ } Export JSON</button>
+          <a href="index.html" class="btn-action">↺ New Analysis</a>
+        </div>
+
+      </section>
+    </div>
+  </main>
+
+  <script src="js/results.js"></script>
+</body>
+</html>

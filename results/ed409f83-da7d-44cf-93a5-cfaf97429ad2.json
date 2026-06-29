@@ -1,0 +1,1612 @@
+{
+  "risk_level": "SAFE",
+  "doc_width": 1126,
+  "doc_height": 1600,
+  "scores": {
+    "image": 0.3634,
+    "text": 0.1522,
+    "rule": 0,
+    "final": 0.1834
+  },
+  "suspicious_regions": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 1126,
+      "h": 1600,
+      "label": "ELA anomaly (mean=15)",
+      "severity": "low"
+    },
+    {
+      "x": 216,
+      "y": 83,
+      "w": 165,
+      "h": 42,
+      "label": "Font size inconsistency: text height 42px vs document averag",
+      "severity": "medium"
+    },
+    {
+      "x": 222,
+      "y": 155,
+      "w": 659,
+      "h": 55,
+      "label": "Font size inconsistency: text height 55px vs document averag",
+      "severity": "medium"
+    },
+    {
+      "x": 261,
+      "y": 233,
+      "w": 594,
+      "h": 44,
+      "label": "Font size inconsistency: text height 44px vs document averag",
+      "severity": "medium"
+    },
+    {
+      "x": 25,
+      "y": 1349,
+      "w": 18,
+      "h": 84,
+      "label": "Font size inconsistency: text height 84px vs document averag",
+      "severity": "medium"
+    },
+    {
+      "x": 322,
+      "y": 138,
+      "w": 108,
+      "h": 26,
+      "label": "Alignment break: isolated text block at x=322 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 328,
+      "y": 304,
+      "w": 128,
+      "h": 26,
+      "label": "Alignment break: isolated text block at x=328 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 737,
+      "y": 301,
+      "w": 38,
+      "h": 16,
+      "label": "Alignment break: isolated text block at x=737 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 797,
+      "y": 292,
+      "w": 127,
+      "h": 29,
+      "label": "Alignment break: isolated text block at x=797 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 395,
+      "y": 341,
+      "w": 117,
+      "h": 28,
+      "label": "Alignment break: isolated text block at x=395 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 243,
+      "y": 677,
+      "w": 99,
+      "h": 26,
+      "label": "Alignment break: isolated text block at x=243 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 118,
+      "y": 680,
+      "w": 128,
+      "h": 24,
+      "label": "Alignment break: isolated text block at x=118 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 849,
+      "y": 967,
+      "w": 24,
+      "h": 20,
+      "label": "Alignment break: isolated text block at x=849 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 1032,
+      "y": 1012,
+      "w": 36,
+      "h": 24,
+      "label": "Alignment break: isolated text block at x=1032 (dominant mar",
+      "severity": "medium"
+    },
+    {
+      "x": 364,
+      "y": 1068,
+      "w": 266,
+      "h": 26,
+      "label": "Alignment break: isolated text block at x=364 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 186,
+      "y": 1320,
+      "w": 146,
+      "h": 24,
+      "label": "Alignment break: isolated text block at x=186 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 282,
+      "y": 1348,
+      "w": 290,
+      "h": 28,
+      "label": "Alignment break: isolated text block at x=282 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 25,
+      "y": 1349,
+      "w": 18,
+      "h": 84,
+      "label": "Alignment break: isolated text block at x=25 (dominant margi",
+      "severity": "medium"
+    }
+  ],
+  "explanations": [
+    {
+      "type": "image",
+      "message": "ELA detected 1 suspicious region(s) with abnormal compression artifacts.",
+      "confidence": 0.4
+    },
+    {
+      "type": "layout",
+      "message": "Font size inconsistency: text height 42px vs document average 23px",
+      "confidence": 0.78
+    },
+    {
+      "type": "layout",
+      "message": "Font size inconsistency: text height 55px vs document average 23px",
+      "confidence": 0.95
+    },
+    {
+      "type": "layout",
+      "message": "Font size inconsistency: text height 44px vs document average 23px",
+      "confidence": 0.87
+    },
+    {
+      "type": "layout",
+      "message": "Font size inconsistency: text height 84px vs document average 23px",
+      "confidence": 0.95
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=322 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=328 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=737 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=797 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=395 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=243 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=118 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=849 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=1032 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=364 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=186 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=282 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=25 (dominant margin ~630px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "High sharpness variance across document (1265) — may indicate mixed-source content",
+      "confidence": 0.63
+    }
+  ],
+  "extracted_text": [
+    {
+      "text": "ZMA02922",
+      "x": 906,
+      "y": 65,
+      "flag": null
+    },
+    {
+      "text": "622748",
+      "x": 432,
+      "y": 82,
+      "flag": null
+    },
+    {
+      "text": "7oft",
+      "x": 600,
+      "y": 78,
+      "flag": null
+    },
+    {
+      "text": "22365648",
+      "x": 216,
+      "y": 83,
+      "flag": null
+    },
+    {
+      "text": "GOVERNMENT OF KARNATAKA",
+      "x": 399,
+      "y": 110,
+      "flag": null
+    },
+    {
+      "text": "8707e38",
+      "x": 322,
+      "y": 138,
+      "flag": null
+    },
+    {
+      "text": "30,5",
+      "x": 440,
+      "y": 136,
+      "flag": null
+    },
+    {
+      "text": "388",
+      "x": 518,
+      "y": 134,
+      "flag": null
+    },
+    {
+      "text": "S8c70",
+      "x": 590,
+      "y": 132,
+      "flag": null
+    },
+    {
+      "text": "Ooze",
+      "x": 686,
+      "y": 130,
+      "flag": null
+    },
+    {
+      "text": "Karnataka Secondary Education Examination Board",
+      "x": 222,
+      "y": 155,
+      "flag": null
+    },
+    {
+      "text": "Bo8 Jkeorlo 33mrJ 33",
+      "x": 227,
+      "y": 217,
+      "flag": null
+    },
+    {
+      "text": "Alarks Statemtent cum Gertificate",
+      "x": 495,
+      "y": 205,
+      "flag": null
+    },
+    {
+      "text": "'B8n %_ndseyofan od.05.23.1 Zoxdoro # nfdornc3c?sznotsox",
+      "x": 261,
+      "y": 233,
+      "flag": null
+    },
+    {
+      "text": "This is (0 certily that the below mcntioned candidate has",
+      "x": 230,
+      "y": 268,
+      "flag": null
+    },
+    {
+      "text": "S,S.LC: Examination:",
+      "x": 702,
+      "y": 264,
+      "flag": null
+    },
+    {
+      "text": "040735098",
+      "x": 921,
+      "y": 269,
+      "flag": null
+    },
+    {
+      "text": "No_",
+      "x": 277,
+      "y": 311,
+      "flag": null
+    },
+    {
+      "text": "20220690095",
+      "x": 328,
+      "y": 304,
+      "flag": null
+    },
+    {
+      "text": "Jonej",
+      "x": 565,
+      "y": 301,
+      "flag": null
+    },
+    {
+      "text": "2dF/ Month",
+      "x": 623,
+      "y": 301,
+      "flag": null
+    },
+    {
+      "text": "Tear",
+      "x": 737,
+      "y": 301,
+      "flag": null
+    },
+    {
+      "text": "APRIL-2022",
+      "x": 797,
+      "y": 292,
+      "flag": null
+    },
+    {
+      "text": "do\"84 1c4",
+      "x": 73,
+      "y": 309,
+      "flag": null
+    },
+    {
+      "text": "Register",
+      "x": 206,
+      "y": 312,
+      "flag": null
+    },
+    {
+      "text": "of Instructon",
+      "x": 269,
+      "y": 348,
+      "flag": null
+    },
+    {
+      "text": "KANNADA",
+      "x": 395,
+      "y": 341,
+      "flag": null
+    },
+    {
+      "text": "B5 Df Um",
+      "x": 564,
+      "y": 338,
+      "flag": null
+    },
+    {
+      "text": "Candidate Type",
+      "x": 666,
+      "y": 336,
+      "flag": null
+    },
+    {
+      "text": "CCE REGULAR FRESI",
+      "x": 812,
+      "y": 336,
+      "flag": null
+    },
+    {
+      "text": "3e0j 3n43",
+      "x": 76,
+      "y": 350,
+      "flag": null
+    },
+    {
+      "text": "Mcdiuni",
+      "x": 199,
+      "y": 353,
+      "flag": null
+    },
+    {
+      "text": "303",
+      "x": 75,
+      "y": 401,
+      "flag": null
+    },
+    {
+      "text": "Namc",
+      "x": 135,
+      "y": 403,
+      "flag": null
+    },
+    {
+      "text": "PAVITRA SHIVAMURTI ADUR",
+      "x": 210,
+      "y": 392,
+      "flag": null
+    },
+    {
+      "text": "3ado0 3r3",
+      "x": 74,
+      "y": 436,
+      "flag": null
+    },
+    {
+      "text": "Fathcr $ Name",
+      "x": 195,
+      "y": 437,
+      "flag": null
+    },
+    {
+      "text": "SHIVAMURTI ADUR",
+      "x": 343,
+      "y": 428,
+      "flag": null
+    },
+    {
+      "text": "33",
+      "x": 77,
+      "y": 483,
+      "flag": null
+    },
+    {
+      "text": "adc 3D",
+      "x": 92,
+      "y": 474,
+      "flag": null
+    },
+    {
+      "text": "Mother' $ Name",
+      "x": 205,
+      "y": 475,
+      "flag": null
+    },
+    {
+      "text": "CHANNAMMA SHIVAMURTI ADUR",
+      "x": 344,
+      "y": 463,
+      "flag": null
+    },
+    {
+      "text": "Oor /",
+      "x": 927,
+      "y": 495,
+      "flag": null
+    },
+    {
+      "text": "GIRL",
+      "x": 984,
+      "y": 498,
+      "flag": null
+    },
+    {
+      "text": "E7 Dzoce",
+      "x": 76,
+      "y": 510,
+      "flag": null
+    },
+    {
+      "text": "24-03-2006 TWCNTY-FOURTH",
+      "x": 204,
+      "y": 510,
+      "flag": null
+    },
+    {
+      "text": "MARCH",
+      "x": 496,
+      "y": 508,
+      "flag": null
+    },
+    {
+      "text": "TWO THOUSAND SIX",
+      "x": 592,
+      "y": 506,
+      "flag": null
+    },
+    {
+      "text": "Gender",
+      "x": 927,
+      "y": 517,
+      "flag": null
+    },
+    {
+      "text": "Djie of Birth",
+      "x": 76,
+      "y": 530,
+      "flag": null
+    },
+    {
+      "text": "Con",
+      "x": 479,
+      "y": 543,
+      "flag": null
+    },
+    {
+      "text": "S7TART",
+      "x": 531,
+      "y": 541,
+      "flag": null
+    },
+    {
+      "text": "15 Jocz",
+      "x": 460,
+      "y": 566,
+      "flag": null
+    },
+    {
+      "text": "Yo3Cj",
+      "x": 660,
+      "y": 561,
+      "flag": null
+    },
+    {
+      "text": "Eo Soot",
+      "x": 815,
+      "y": 567,
+      "flag": null
+    },
+    {
+      "text": "303537",
+      "x": 635,
+      "y": 573,
+      "flag": null
+    },
+    {
+      "text": "EXTERNAL",
+      "x": 460,
+      "y": 593,
+      "flag": null
+    },
+    {
+      "text": "INTTRNAL",
+      "x": 643,
+      "y": 601,
+      "flag": null
+    },
+    {
+      "text": "TOEEAAES",
+      "x": 803,
+      "y": 597,
+      "flag": null
+    },
+    {
+      "text": "EXAMINATION",
+      "x": 444,
+      "y": 611,
+      "flag": null
+    },
+    {
+      "text": "ASSESSMENT",
+      "x": 634,
+      "y": 614,
+      "flag": null
+    },
+    {
+      "text": "ToZ",
+      "x": 411,
+      "y": 637,
+      "flag": null
+    },
+    {
+      "text": "63",
+      "x": 471,
+      "y": 637,
+      "flag": null
+    },
+    {
+      "text": "T9AD",
+      "x": 545,
+      "y": 635,
+      "flag": null
+    },
+    {
+      "text": "Toz",
+      "x": 627,
+      "y": 633,
+      "flag": null
+    },
+    {
+      "text": "Te:",
+      "x": 695,
+      "y": 631,
+      "flag": null
+    },
+    {
+      "text": "Toz",
+      "x": 773,
+      "y": 631,
+      "flag": null
+    },
+    {
+      "text": "63",
+      "x": 835,
+      "y": 629,
+      "flag": null
+    },
+    {
+      "text": "LD",
+      "x": 909,
+      "y": 631,
+      "flag": null
+    },
+    {
+      "text": "3i088 Dzabneo",
+      "x": 158,
+      "y": 654,
+      "flag": null
+    },
+    {
+      "text": "yceneo | yoaneo",
+      "x": 400,
+      "y": 648,
+      "flag": null
+    },
+    {
+      "text": "Uj8nt",
+      "x": 540,
+      "y": 652,
+      "flag": null
+    },
+    {
+      "text": "U887s",
+      "x": 616,
+      "y": 648,
+      "flag": null
+    },
+    {
+      "text": "Ucateo)",
+      "x": 688,
+      "y": 648,
+      "flag": null
+    },
+    {
+      "text": "Yqjtt | Y576",
+      "x": 762,
+      "y": 644,
+      "flag": null
+    },
+    {
+      "text": "Yc876",
+      "x": 896,
+      "y": 640,
+      "flag": null
+    },
+    {
+      "text": "3c",
+      "x": 996,
+      "y": 646,
+      "flag": null
+    },
+    {
+      "text": "SUBJECTS",
+      "x": 243,
+      "y": 677,
+      "flag": null
+    },
+    {
+      "text": "MAL",
+      "x": 409,
+      "y": 681,
+      "flag": null
+    },
+    {
+      "text": "MN:",
+      "x": 473,
+      "y": 681,
+      "flag": null
+    },
+    {
+      "text": "MLARKS",
+      "x": 541,
+      "y": 677,
+      "flag": null
+    },
+    {
+      "text": "MAX",
+      "x": 625,
+      "y": 677,
+      "flag": null
+    },
+    {
+      "text": "ALARKS",
+      "x": 693,
+      "y": 675,
+      "flag": null
+    },
+    {
+      "text": "MAL",
+      "x": 771,
+      "y": 673,
+      "flag": null
+    },
+    {
+      "text": "MN:",
+      "x": 837,
+      "y": 673,
+      "flag": null
+    },
+    {
+      "text": "TOTAL",
+      "x": 903,
+      "y": 671,
+      "flag": null
+    },
+    {
+      "text": "GRADE",
+      "x": 989,
+      "y": 666,
+      "flag": null
+    },
+    {
+      "text": "SCHOLASTIC",
+      "x": 118,
+      "y": 680,
+      "flag": null
+    },
+    {
+      "text": "ALARKS",
+      "x": 405,
+      "y": 697,
+      "flag": null
+    },
+    {
+      "text": "MARKS",
+      "x": 464,
+      "y": 693,
+      "flag": null
+    },
+    {
+      "text": "OITAINED",
+      "x": 528,
+      "y": 692,
+      "flag": null
+    },
+    {
+      "text": "MARKS",
+      "x": 619,
+      "y": 693,
+      "flag": null
+    },
+    {
+      "text": "OITAINED",
+      "x": 681,
+      "y": 691,
+      "flag": null
+    },
+    {
+      "text": "MLARKS",
+      "x": 765,
+      "y": 691,
+      "flag": null
+    },
+    {
+      "text": "MLARKS",
+      "x": 829,
+      "y": 689,
+      "flag": null
+    },
+    {
+      "text": "MARKS",
+      "x": 903,
+      "y": 687,
+      "flag": null
+    },
+    {
+      "text": "363",
+      "x": 90,
+      "y": 724,
+      "flag": null
+    },
+    {
+      "text": "rod",
+      "x": 149,
+      "y": 727,
+      "flag": null
+    },
+    {
+      "text": "FIRST LANGUAGE",
+      "x": 199,
+      "y": 723,
+      "flag": null
+    },
+    {
+      "text": "10O",
+      "x": 413,
+      "y": 733,
+      "flag": null
+    },
+    {
+      "text": "35",
+      "x": 469,
+      "y": 731,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 548,
+      "y": 724,
+      "flag": null
+    },
+    {
+      "text": "25",
+      "x": 633,
+      "y": 729,
+      "flag": null
+    },
+    {
+      "text": "25",
+      "x": 704,
+      "y": 724,
+      "flag": null
+    },
+    {
+      "text": "125",
+      "x": 777,
+      "y": 725,
+      "flag": null
+    },
+    {
+      "text": "44",
+      "x": 847,
+      "y": 727,
+      "flag": null
+    },
+    {
+      "text": "125",
+      "x": 916,
+      "y": 722,
+      "flag": null
+    },
+    {
+      "text": "A+",
+      "x": 1009,
+      "y": 723,
+      "flag": null
+    },
+    {
+      "text": "KANNADA",
+      "x": 148,
+      "y": 742,
+      "flag": null
+    },
+    {
+      "text": "D80 17",
+      "x": 91,
+      "y": 774,
+      "flag": null
+    },
+    {
+      "text": "SECOND LANGUAGE",
+      "x": 201,
+      "y": 766,
+      "flag": null
+    },
+    {
+      "text": "80",
+      "x": 417,
+      "y": 779,
+      "flag": null
+    },
+    {
+      "text": "28",
+      "x": 469,
+      "y": 779,
+      "flag": null
+    },
+    {
+      "text": "78",
+      "x": 554,
+      "y": 772,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 633,
+      "y": 775,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 704,
+      "y": 770,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 777,
+      "y": 773,
+      "flag": null
+    },
+    {
+      "text": "35",
+      "x": 845,
+      "y": 771,
+      "flag": null
+    },
+    {
+      "text": "98",
+      "x": 918,
+      "y": 768,
+      "flag": null
+    },
+    {
+      "text": "A+",
+      "x": 1009,
+      "y": 769,
+      "flag": null
+    },
+    {
+      "text": "ENGLISH",
+      "x": 147,
+      "y": 788,
+      "flag": null
+    },
+    {
+      "text": "330 #",
+      "x": 87,
+      "y": 819,
+      "flag": null
+    },
+    {
+      "text": "THIRD LANGUACE",
+      "x": 203,
+      "y": 819,
+      "flag": null
+    },
+    {
+      "text": "80",
+      "x": 417,
+      "y": 825,
+      "flag": null
+    },
+    {
+      "text": "28",
+      "x": 469,
+      "y": 823,
+      "flag": null
+    },
+    {
+      "text": "80",
+      "x": 554,
+      "y": 820,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 635,
+      "y": 823,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 706,
+      "y": 820,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 779,
+      "y": 823,
+      "flag": null
+    },
+    {
+      "text": "35",
+      "x": 845,
+      "y": 819,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 920,
+      "y": 818,
+      "flag": null
+    },
+    {
+      "text": "A+",
+      "x": 1011,
+      "y": 819,
+      "flag": null
+    },
+    {
+      "text": "HINDI",
+      "x": 146,
+      "y": 838,
+      "flag": null
+    },
+    {
+      "text": "Trs",
+      "x": 89,
+      "y": 879,
+      "flag": null
+    },
+    {
+      "text": "MATHEMATICS",
+      "x": 141,
+      "y": 875,
+      "flag": null
+    },
+    {
+      "text": "80",
+      "x": 419,
+      "y": 879,
+      "flag": null
+    },
+    {
+      "text": "28",
+      "x": 469,
+      "y": 875,
+      "flag": null
+    },
+    {
+      "text": "76",
+      "x": 554,
+      "y": 868,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 635,
+      "y": 873,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 706,
+      "y": 868,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 779,
+      "y": 869,
+      "flag": null
+    },
+    {
+      "text": "35",
+      "x": 847,
+      "y": 869,
+      "flag": null
+    },
+    {
+      "text": "96",
+      "x": 920,
+      "y": 866,
+      "flag": null
+    },
+    {
+      "text": "A+",
+      "x": 1013,
+      "y": 867,
+      "flag": null
+    },
+    {
+      "text": "80",
+      "x": 417,
+      "y": 921,
+      "flag": null
+    },
+    {
+      "text": "28",
+      "x": 469,
+      "y": 921,
+      "flag": null
+    },
+    {
+      "text": "70",
+      "x": 554,
+      "y": 916,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 635,
+      "y": 917,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 706,
+      "y": 914,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 781,
+      "y": 915,
+      "flag": null
+    },
+    {
+      "text": "15",
+      "x": 847,
+      "y": 915,
+      "flag": null
+    },
+    {
+      "text": "90",
+      "x": 920,
+      "y": 912,
+      "flag": null
+    },
+    {
+      "text": "A+",
+      "x": 1015,
+      "y": 915,
+      "flag": null
+    },
+    {
+      "text": "62",
+      "x": 88,
+      "y": 930,
+      "flag": null
+    },
+    {
+      "text": "SCIENCE",
+      "x": 153,
+      "y": 929,
+      "flag": null
+    },
+    {
+      "text": "IznE 0e4",
+      "x": 86,
+      "y": 976,
+      "flag": null
+    },
+    {
+      "text": "SOCIAL SCIENCE",
+      "x": 208,
+      "y": 972,
+      "flag": null
+    },
+    {
+      "text": "80",
+      "x": 417,
+      "y": 975,
+      "flag": null
+    },
+    {
+      "text": "28",
+      "x": 469,
+      "y": 973,
+      "flag": null
+    },
+    {
+      "text": "80",
+      "x": 554,
+      "y": 966,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 635,
+      "y": 971,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 708,
+      "y": 964,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 781,
+      "y": 969,
+      "flag": null
+    },
+    {
+      "text": "35",
+      "x": 849,
+      "y": 967,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 922,
+      "y": 962,
+      "flag": null
+    },
+    {
+      "text": "A+",
+      "x": 1015,
+      "y": 965,
+      "flag": null
+    },
+    {
+      "text": "423",
+      "x": 985,
+      "y": 1005,
+      "flag": null
+    },
+    {
+      "text": "Ld @osteo",
+      "x": 86,
+      "y": 1020,
+      "flag": null
+    },
+    {
+      "text": "TOTAL MARKS",
+      "x": 222,
+      "y": 1020,
+      "flag": null
+    },
+    {
+      "text": "500",
+      "x": 413,
+      "y": 1023,
+      "flag": null
+    },
+    {
+      "text": "175",
+      "x": 466,
+      "y": 1020,
+      "flag": null
+    },
+    {
+      "text": "484",
+      "x": 544,
+      "y": 1016,
+      "flag": null
+    },
+    {
+      "text": "125",
+      "x": 631,
+      "y": 1019,
+      "flag": null
+    },
+    {
+      "text": "125",
+      "x": 698,
+      "y": 1014,
+      "flag": null
+    },
+    {
+      "text": "625",
+      "x": 781,
+      "y": 1017,
+      "flag": null
+    },
+    {
+      "text": "219",
+      "x": 845,
+      "y": 1017,
+      "flag": null
+    },
+    {
+      "text": "609",
+      "x": 916,
+      "y": 1012,
+      "flag": null
+    },
+    {
+      "text": "CGA",
+      "x": 989,
+      "y": 1023,
+      "flag": null
+    },
+    {
+      "text": "A+",
+      "x": 1032,
+      "y": 1012,
+      "flag": null
+    },
+    {
+      "text": "7Q1E2048c8t46 (Y1etro",
+      "x": 64,
+      "y": 1064,
+      "flag": null
+    },
+    {
+      "text": "SIX HUNDRED NINE ONLY",
+      "x": 364,
+      "y": 1068,
+      "flag": null
+    },
+    {
+      "text": "Percentage / (97.44%)",
+      "x": 834,
+      "y": 1061,
+      "flag": null
+    },
+    {
+      "text": "TOTAL MARKS OBTAINED (IN WORDS)",
+      "x": 64,
+      "y": 1088,
+      "flag": null
+    },
+    {
+      "text": "3rjz",
+      "x": 833,
+      "y": 1083,
+      "flag": null
+    },
+    {
+      "text": "0/ PART",
+      "x": 530,
+      "y": 1114,
+      "flag": null
+    },
+    {
+      "text": "2/",
+      "x": 98,
+      "y": 1148,
+      "flag": null
+    },
+    {
+      "text": "4233535 0E0teo",
+      "x": 172,
+      "y": 1142,
+      "flag": null
+    },
+    {
+      "text": "3r3",
+      "x": 448,
+      "y": 1140,
+      "flag": null
+    },
+    {
+      "text": "5.4/",
+      "x": 582,
+      "y": 1140,
+      "flag": null
+    },
+    {
+      "text": "72308 33auteo",
+      "x": 682,
+      "y": 1134,
+      "flag": null
+    },
+    {
+      "text": "355",
+      "x": 962,
+      "y": 1132,
+      "flag": null
+    },
+    {
+      "text": "CO",
+      "x": 165,
+      "y": 1171,
+      "flag": null
+    },
+    {
+      "text": "~SCHiOLASTIC SUBJECTS",
+      "x": 190,
+      "y": 1160,
+      "flag": null
+    },
+    {
+      "text": "GRADE",
+      "x": 445,
+      "y": 1165,
+      "flag": null
+    },
+    {
+      "text": "SLNo_",
+      "x": 585,
+      "y": 1165,
+      "flag": null
+    },
+    {
+      "text": "cO-ScHoLASTIC SUDJECTS",
+      "x": 670,
+      "y": 1156,
+      "flag": null
+    },
+    {
+      "text": "GRADE",
+      "x": 961,
+      "y": 1157,
+      "flag": null
+    },
+    {
+      "text": "SL: No.",
+      "x": 79,
+      "y": 1175,
+      "flag": null
+    },
+    {
+      "text": "P5Z? erm %eD",
+      "x": 136,
+      "y": 1188,
+      "flag": null
+    },
+    {
+      "text": "rn04n-393o7e",
+      "x": 646,
+      "y": 1182,
+      "flag": null
+    },
+    {
+      "text": "IPHYSICAL & HEALTH EDUCATION",
+      "x": 134,
+      "y": 1206,
+      "flag": null
+    },
+    {
+      "text": "IATTITUDE & VALUES",
+      "x": 644,
+      "y": 1200,
+      "flag": null
+    },
+    {
+      "text": "Dorofole",
+      "x": 139,
+      "y": 1233,
+      "flag": null
+    },
+    {
+      "text": "1o? 6803",
+      "x": 646,
+      "y": 1226,
+      "flag": null
+    },
+    {
+      "text": "IORK EXPERIENCE",
+      "x": 134,
+      "y": 1251,
+      "flag": null
+    },
+    {
+      "text": "ART EDUCATION",
+      "x": 647,
+      "y": 1247,
+      "flag": null
+    },
+    {
+      "text": "KSEEB KSEEB KSEEB KSEEB KSEEB KSEE KSEEB KSEEB KSEEB KSEEB KSEEB KSEEB KSEEB KSEEB KSEEB]",
+      "x": 108,
+      "y": 1278,
+      "flag": null
+    },
+    {
+      "text": "5e6r Kobcz",
+      "x": 66,
+      "y": 1322,
+      "flag": null
+    },
+    {
+      "text": "SCHOOL CODE",
+      "x": 186,
+      "y": 1320,
+      "flag": null
+    },
+    {
+      "text": "MA0033",
+      "x": 338,
+      "y": 1318,
+      "flag": null
+    },
+    {
+      "text": "5og @r0 33 tex",
+      "x": 68,
+      "y": 1354,
+      "flag": null
+    },
+    {
+      "text": "SCHOOL NAME AND ADDRESS",
+      "x": 282,
+      "y": 1348,
+      "flag": null
+    },
+    {
+      "text": "1",
+      "x": 25,
+      "y": 1349,
+      "flag": null
+    },
+    {
+      "text": "\"TES COMPOSITE JUNIOR COLLECE",
+      "x": 62,
+      "y": 1384,
+      "flag": null
+    },
+    {
+      "text": "AKKI-ALUR HANGAL TALUKHAVERI DISTRICT,-584102",
+      "x": 62,
+      "y": 1417,
+      "flag": null
+    },
+    {
+      "text": "QQQDfObf",
+      "x": 818,
+      "y": 1410,
+      "flag": null
+    },
+    {
+      "text": "6SDFu6 30*4Q",
+      "x": 692,
+      "y": 1434,
+      "flag": null
+    },
+    {
+      "text": "DoCC , Uonead)",
+      "x": 893,
+      "y": 1433,
+      "flag": null
+    },
+    {
+      "text": "SECRETARY",
+      "x": 819,
+      "y": 1463,
+      "flag": null
+    },
+    {
+      "text": "KARNATARA SECONDARY EDUCATION EXAMINATION HOARD",
+      "x": 640,
+      "y": 1480,
+      "flag": null
+    },
+    {
+      "text": "Oveos/ DATE",
+      "x": 60,
+      "y": 1506,
+      "flag": null
+    },
+    {
+      "text": "19-05-2022",
+      "x": 192,
+      "y": 1502,
+      "flag": null
+    },
+    {
+      "text": "DENGALUIQU",
+      "x": 817,
+      "y": 1503,
+      "flag": null
+    },
+    {
+      "text": "Dassed",
+      "x": 650,
+      "y": 273,
+      "flag": null
+    },
+    {
+      "text": "m",
+      "x": 478,
+      "y": 1118,
+      "flag": null
+    },
+    {
+      "text": "3oeor",
+      "x": 843,
+      "y": 1430,
+      "flag": null
+    }
+  ]
+}

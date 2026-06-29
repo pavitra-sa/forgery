@@ -1,0 +1,784 @@
+{
+  "risk_level": "HIGH_RISK",
+  "doc_width": 1077,
+  "doc_height": 1134,
+  "scores": {
+    "image": 0.3594,
+    "text": 0.0533,
+    "rule": 0.88,
+    "final": 0.4651
+  },
+  "suspicious_regions": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 1077,
+      "h": 1134,
+      "label": "ELA anomaly (mean=15)",
+      "severity": "low"
+    },
+    {
+      "x": 243,
+      "y": 21,
+      "w": 778,
+      "h": 64,
+      "label": "Font size inconsistency: text height 64px vs document averag",
+      "severity": "medium"
+    },
+    {
+      "x": 386,
+      "y": 70,
+      "w": 476,
+      "h": 50,
+      "label": "Font size inconsistency: text height 50px vs document averag",
+      "severity": "medium"
+    },
+    {
+      "x": 215,
+      "y": 118,
+      "w": 815,
+      "h": 54,
+      "label": "Font size inconsistency: text height 54px vs document averag",
+      "severity": "medium"
+    },
+    {
+      "x": 595,
+      "y": 209,
+      "w": 95,
+      "h": 44,
+      "label": "Alignment break: isolated text block at x=595 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 133,
+      "y": 301,
+      "w": 48,
+      "h": 16,
+      "label": "Alignment break: isolated text block at x=133 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 504,
+      "y": 291,
+      "w": 198,
+      "h": 30,
+      "label": "Alignment break: isolated text block at x=504 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 898,
+      "y": 283,
+      "w": 146,
+      "h": 33,
+      "label": "Alignment break: isolated text block at x=898 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 496,
+      "y": 316,
+      "w": 214,
+      "h": 24,
+      "label": "Alignment break: isolated text block at x=496 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 766,
+      "y": 356,
+      "w": 58,
+      "h": 24,
+      "label": "Alignment break: isolated text block at x=766 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 936,
+      "y": 352,
+      "w": 90,
+      "h": 26,
+      "label": "Alignment break: isolated text block at x=936 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 112,
+      "y": 406,
+      "w": 111,
+      "h": 36,
+      "label": "Alignment break: isolated text block at x=112 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 469,
+      "y": 597,
+      "w": 70,
+      "h": 20,
+      "label": "Alignment break: isolated text block at x=469 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 813,
+      "y": 597,
+      "w": 142,
+      "h": 20,
+      "label": "Alignment break: isolated text block at x=813 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 623,
+      "y": 613,
+      "w": 88,
+      "h": 18,
+      "label": "Alignment break: isolated text block at x=623 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 306,
+      "y": 1046,
+      "w": 62,
+      "h": 24,
+      "label": "Alignment break: isolated text block at x=306 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 732,
+      "y": 1018,
+      "w": 220,
+      "h": 36,
+      "label": "Unusual vertical gap (146px) before text block — possible li",
+      "severity": "medium"
+    },
+    {
+      "x": 532,
+      "y": 358,
+      "w": 110,
+      "h": 24,
+      "label": "invalid_date",
+      "severity": "high"
+    }
+  ],
+  "explanations": [
+    {
+      "type": "image",
+      "message": "ELA detected 1 suspicious region(s) with abnormal compression artifacts.",
+      "confidence": 0.4
+    },
+    {
+      "type": "layout",
+      "message": "Font size inconsistency: text height 64px vs document average 27px",
+      "confidence": 0.95
+    },
+    {
+      "type": "layout",
+      "message": "Font size inconsistency: text height 50px vs document average 27px",
+      "confidence": 0.82
+    },
+    {
+      "type": "layout",
+      "message": "Font size inconsistency: text height 54px vs document average 27px",
+      "confidence": 0.95
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=595 (dominant margin ~555px)",
+      "confidence": 0.7
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=133 (dominant margin ~555px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=504 (dominant margin ~555px)",
+      "confidence": 0.76
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=898 (dominant margin ~555px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=496 (dominant margin ~555px)",
+      "confidence": 0.79
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=766 (dominant margin ~555px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=936 (dominant margin ~555px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=112 (dominant margin ~555px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=469 (dominant margin ~555px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=813 (dominant margin ~555px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=623 (dominant margin ~555px)",
+      "confidence": 0.84
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=306 (dominant margin ~555px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Unusual vertical gap (146px) before text block — possible line insertion",
+      "confidence": 0.8
+    },
+    {
+      "type": "layout",
+      "message": "High sharpness variance across document (1112) — may indicate mixed-source content",
+      "confidence": 0.56
+    },
+    {
+      "type": "rule",
+      "message": "Invalid date: '56.04.001' — not a real calendar date",
+      "confidence": 0.88
+    }
+  ],
+  "extracted_text": [
+    {
+      "text": "TERTE FTo4 Hreafid & Ueq 4rezfia5 f91HUT #3a , gu",
+      "x": 243,
+      "y": 21,
+      "flag": null
+    },
+    {
+      "text": "Hlaharashtra State @koard ()f",
+      "x": 386,
+      "y": 70,
+      "flag": null
+    },
+    {
+      "text": "Secondarg ad Higher Secondarg Ebucation, Ulune",
+      "x": 215,
+      "y": 118,
+      "flag": null
+    },
+    {
+      "text": "HTAIITATG farnrifiu #37 / AURANGABAD DIVISIONAL BOARD",
+      "x": 228,
+      "y": 174,
+      "flag": null
+    },
+    {
+      "text": "37 78274T 4HTUTYH",
+      "x": 266,
+      "y": 216,
+      "flag": null
+    },
+    {
+      "text": "qat",
+      "x": 595,
+      "y": 209,
+      "flag": null
+    },
+    {
+      "text": "1UT4TG",
+      "x": 726,
+      "y": 216,
+      "flag": null
+    },
+    {
+      "text": "HIGHER SECONDARY CERTIFICATE EXAMINATION",
+      "x": 120,
+      "y": 253,
+      "flag": null
+    },
+    {
+      "text": "STATEMENT OF MARKS",
+      "x": 719,
+      "y": 250,
+      "flag": null
+    },
+    {
+      "text": "PTTI",
+      "x": 133,
+      "y": 301,
+      "flag": null
+    },
+    {
+      "text": "3TT 5hTr",
+      "x": 274,
+      "y": 294,
+      "flag": null
+    },
+    {
+      "text": "8 5ha",
+      "x": 400,
+      "y": 294,
+      "flag": null
+    },
+    {
+      "text": "Fiaa j3.4144.7131 74n",
+      "x": 504,
+      "y": 291,
+      "flag": null
+    },
+    {
+      "text": "7era & (Jov)",
+      "x": 727,
+      "y": 289,
+      "flag": null
+    },
+    {
+      "text": "7rnr7 *44",
+      "x": 898,
+      "y": 283,
+      "flag": null
+    },
+    {
+      "text": "STREAM",
+      "x": 119,
+      "y": 319,
+      "flag": null
+    },
+    {
+      "text": "SEAT NO.",
+      "x": 282,
+      "y": 316,
+      "flag": null
+    },
+    {
+      "text": "CENTRE NO,",
+      "x": 390,
+      "y": 316,
+      "flag": null
+    },
+    {
+      "text": "DIST & HR SEC SCHOOL NO:",
+      "x": 496,
+      "y": 316,
+      "flag": null
+    },
+    {
+      "text": "YEAR OF EXAM (MAIN) ISr.no. Of StatemenT",
+      "x": 718,
+      "y": 312,
+      "flag": null
+    },
+    {
+      "text": "SCIENCE",
+      "x": 116,
+      "y": 360,
+      "flag": null
+    },
+    {
+      "text": "RO15812",
+      "x": 273,
+      "y": 357,
+      "flag": null
+    },
+    {
+      "text": "0095",
+      "x": 412,
+      "y": 358,
+      "flag": null
+    },
+    {
+      "text": "56.04.001",
+      "x": 532,
+      "y": 358,
+      "flag": "invalid_date"
+    },
+    {
+      "text": "2021",
+      "x": 766,
+      "y": 356,
+      "flag": null
+    },
+    {
+      "text": "030390",
+      "x": 936,
+      "y": 352,
+      "flag": null
+    },
+    {
+      "text": "Jhakia",
+      "x": 112,
+      "y": 406,
+      "flag": null
+    },
+    {
+      "text": "Ta (3TE73 52m5) / CANDIDATE'S FULL NAME (SURNAME FIRST)",
+      "x": 283,
+      "y": 405,
+      "flag": null
+    },
+    {
+      "text": "Warkad Gaurav Arun",
+      "x": 399,
+      "y": 455,
+      "flag": null
+    },
+    {
+      "text": "JanTZ4T 350 Ta / CANDIDATE'S MOTHER'S NAME",
+      "x": 76,
+      "y": 513,
+      "flag": null
+    },
+    {
+      "text": "Pramila",
+      "x": 663,
+      "y": 514,
+      "flag": null
+    },
+    {
+      "text": "3Ta",
+      "x": 553,
+      "y": 561,
+      "flag": null
+    },
+    {
+      "text": "4TG yuT frrat etufl / Marks or Grade Obtained",
+      "x": 660,
+      "y": 552,
+      "flag": null
+    },
+    {
+      "text": "farardl Hiafar 74io & fatana 7a",
+      "x": 81,
+      "y": 568,
+      "flag": null
+    },
+    {
+      "text": "19194",
+      "x": 475,
+      "y": 581,
+      "flag": null
+    },
+    {
+      "text": "T\"",
+      "x": 560,
+      "y": 576,
+      "flag": null
+    },
+    {
+      "text": "Subject Codc No. and Subject Name",
+      "x": 82,
+      "y": 596,
+      "flag": null
+    },
+    {
+      "text": "Medium",
+      "x": 469,
+      "y": 597,
+      "flag": null
+    },
+    {
+      "text": "Max.",
+      "x": 559,
+      "y": 599,
+      "flag": null
+    },
+    {
+      "text": "35ata",
+      "x": 641,
+      "y": 591,
+      "flag": null
+    },
+    {
+      "text": "38d / In Words",
+      "x": 813,
+      "y": 597,
+      "flag": null
+    },
+    {
+      "text": "Marks",
+      "x": 555,
+      "y": 617,
+      "flag": null
+    },
+    {
+      "text": "In Flgures",
+      "x": 623,
+      "y": 613,
+      "flag": null
+    },
+    {
+      "text": "01 ENGLISH",
+      "x": 84,
+      "y": 654,
+      "flag": null
+    },
+    {
+      "text": "ENG",
+      "x": 480,
+      "y": 654,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 556,
+      "y": 652,
+      "flag": null
+    },
+    {
+      "text": "084",
+      "x": 646,
+      "y": 652,
+      "flag": null
+    },
+    {
+      "text": "EIGHTYFOUR",
+      "x": 730,
+      "y": 650,
+      "flag": null
+    },
+    {
+      "text": "04 HINDI",
+      "x": 84,
+      "y": 684,
+      "flag": null
+    },
+    {
+      "text": "HIN",
+      "x": 480,
+      "y": 682,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 556,
+      "y": 682,
+      "flag": null
+    },
+    {
+      "text": "087",
+      "x": 646,
+      "y": 682,
+      "flag": null
+    },
+    {
+      "text": "EIGHTYSEVEN",
+      "x": 730,
+      "y": 680,
+      "flag": null
+    },
+    {
+      "text": "40 MATHEMATICS & STATiSTiCS",
+      "x": 86,
+      "y": 711,
+      "flag": null
+    },
+    {
+      "text": "ENG",
+      "x": 480,
+      "y": 712,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 556,
+      "y": 712,
+      "flag": null
+    },
+    {
+      "text": "083",
+      "x": 646,
+      "y": 710,
+      "flag": null
+    },
+    {
+      "text": "EIGHTYTHREE",
+      "x": 730,
+      "y": 708,
+      "flag": null
+    },
+    {
+      "text": "54 PhysICS",
+      "x": 86,
+      "y": 742,
+      "flag": null
+    },
+    {
+      "text": "ENG",
+      "x": 482,
+      "y": 740,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 556,
+      "y": 740,
+      "flag": null
+    },
+    {
+      "text": "087",
+      "x": 646,
+      "y": 740,
+      "flag": null
+    },
+    {
+      "text": "EIGHTYSEVEN",
+      "x": 730,
+      "y": 738,
+      "flag": null
+    },
+    {
+      "text": "55 CHEMISTRY",
+      "x": 86,
+      "y": 772,
+      "flag": null
+    },
+    {
+      "text": "ENG",
+      "x": 482,
+      "y": 770,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 556,
+      "y": 770,
+      "flag": null
+    },
+    {
+      "text": "081",
+      "x": 646,
+      "y": 768,
+      "flag": null
+    },
+    {
+      "text": "EIGHTYONE",
+      "x": 730,
+      "y": 768,
+      "flag": null
+    },
+    {
+      "text": "56 BIOLOGY",
+      "x": 86,
+      "y": 802,
+      "flag": null
+    },
+    {
+      "text": "ENG",
+      "x": 482,
+      "y": 800,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 556,
+      "y": 798,
+      "flag": null
+    },
+    {
+      "text": "081",
+      "x": 646,
+      "y": 798,
+      "flag": null
+    },
+    {
+      "text": "EIGHTYONE",
+      "x": 730,
+      "y": 796,
+      "flag": null
+    },
+    {
+      "text": "31 ENV. EDU: & WATER SECURITY",
+      "x": 84,
+      "y": 828,
+      "flag": null
+    },
+    {
+      "text": "MAR",
+      "x": 482,
+      "y": 828,
+      "flag": null
+    },
+    {
+      "text": "30 HEALTH & PHYSICAL EDUCATION",
+      "x": 86,
+      "y": 858,
+      "flag": null
+    },
+    {
+      "text": "MAR",
+      "x": 482,
+      "y": 858,
+      "flag": null
+    },
+    {
+      "text": "zahan/ Percentage",
+      "x": 69,
+      "y": 1032,
+      "flag": null
+    },
+    {
+      "text": "83.83",
+      "x": 306,
+      "y": 1046,
+      "flag": null
+    },
+    {
+      "text": "Qeul Ju",
+      "x": 430,
+      "y": 1034,
+      "flag": null
+    },
+    {
+      "text": "600",
+      "x": 564,
+      "y": 1042,
+      "flag": null
+    },
+    {
+      "text": "503",
+      "x": 654,
+      "y": 1042,
+      "flag": null
+    },
+    {
+      "text": "FIVE HUNDRED AND",
+      "x": 732,
+      "y": 1028,
+      "flag": null
+    },
+    {
+      "text": "Total Marks",
+      "x": 430,
+      "y": 1060,
+      "flag": null
+    },
+    {
+      "text": "THREE",
+      "x": 732,
+      "y": 1056,
+      "flag": null
+    },
+    {
+      "text": "FTa Result",
+      "x": 70,
+      "y": 1096,
+      "flag": null
+    },
+    {
+      "text": "PASS",
+      "x": 231,
+      "y": 1092,
+      "flag": null
+    },
+    {
+      "text": "rqof",
+      "x": 221,
+      "y": 412,
+      "flag": null
+    }
+  ]
+}

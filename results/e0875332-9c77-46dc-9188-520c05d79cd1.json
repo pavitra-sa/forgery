@@ -1,0 +1,999 @@
+{
+  "risk_level": "SAFE",
+  "doc_width": 1153,
+  "doc_height": 1600,
+  "scores": {
+    "image": 0.3647,
+    "text": 0.1285,
+    "rule": 0,
+    "final": 0.178
+  },
+  "suspicious_regions": [
+    {
+      "x": 0,
+      "y": 0,
+      "w": 1153,
+      "h": 1600,
+      "label": "ELA anomaly (mean=15)",
+      "severity": "low"
+    },
+    {
+      "x": 73,
+      "y": 372,
+      "w": 993,
+      "h": 61,
+      "label": "Font size inconsistency: text height 61px vs document averag",
+      "severity": "medium"
+    },
+    {
+      "x": 10,
+      "y": 1260,
+      "w": 24,
+      "h": 82,
+      "label": "Font size inconsistency: text height 82px vs document averag",
+      "severity": "medium"
+    },
+    {
+      "x": 820,
+      "y": 1447,
+      "w": 166,
+      "h": 65,
+      "label": "Font size inconsistency: text height 65px vs document averag",
+      "severity": "medium"
+    },
+    {
+      "x": 130,
+      "y": 135,
+      "w": 169,
+      "h": 40,
+      "label": "Alignment break: isolated text block at x=130 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 492,
+      "y": 205,
+      "w": 154,
+      "h": 29,
+      "label": "Alignment break: isolated text block at x=492 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 792,
+      "y": 460,
+      "w": 54,
+      "h": 24,
+      "label": "Alignment break: isolated text block at x=792 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 159,
+      "y": 515,
+      "w": 62,
+      "h": 16,
+      "label": "Alignment break: isolated text block at x=159 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 233,
+      "y": 506,
+      "w": 99,
+      "h": 28,
+      "label": "Alignment break: isolated text block at x=233 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 413,
+      "y": 735,
+      "w": 56,
+      "h": 14,
+      "label": "Alignment break: isolated text block at x=413 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 593,
+      "y": 725,
+      "w": 197,
+      "h": 24,
+      "label": "Alignment break: isolated text block at x=593 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 382,
+      "y": 746,
+      "w": 117,
+      "h": 17,
+      "label": "Alignment break: isolated text block at x=382 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 565,
+      "y": 747,
+      "w": 130,
+      "h": 14,
+      "label": "Alignment break: isolated text block at x=565 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 463,
+      "y": 771,
+      "w": 80,
+      "h": 16,
+      "label": "Alignment break: isolated text block at x=463 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 715,
+      "y": 767,
+      "w": 80,
+      "h": 16,
+      "label": "Alignment break: isolated text block at x=715 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 969,
+      "y": 763,
+      "w": 80,
+      "h": 16,
+      "label": "Alignment break: isolated text block at x=969 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 453,
+      "y": 789,
+      "w": 100,
+      "h": 16,
+      "label": "Alignment break: isolated text block at x=453 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 959,
+      "y": 781,
+      "w": 102,
+      "h": 16,
+      "label": "Alignment break: isolated text block at x=959 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 862,
+      "y": 820,
+      "w": 40,
+      "h": 24,
+      "label": "Alignment break: isolated text block at x=862 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 124,
+      "y": 908,
+      "w": 154,
+      "h": 28,
+      "label": "Alignment break: isolated text block at x=124 (dominant marg",
+      "severity": "medium"
+    },
+    {
+      "x": 10,
+      "y": 1260,
+      "w": 24,
+      "h": 82,
+      "label": "Alignment break: isolated text block at x=10 (dominant margi",
+      "severity": "medium"
+    },
+    {
+      "x": 820,
+      "y": 1447,
+      "w": 166,
+      "h": 65,
+      "label": "Alignment break: isolated text block at x=820 (dominant marg",
+      "severity": "medium"
+    }
+  ],
+  "explanations": [
+    {
+      "type": "image",
+      "message": "ELA detected 1 suspicious region(s) with abnormal compression artifacts.",
+      "confidence": 0.4
+    },
+    {
+      "type": "layout",
+      "message": "Font size inconsistency: text height 61px vs document average 25px",
+      "confidence": 0.95
+    },
+    {
+      "type": "layout",
+      "message": "Font size inconsistency: text height 82px vs document average 25px",
+      "confidence": 0.95
+    },
+    {
+      "type": "layout",
+      "message": "Font size inconsistency: text height 65px vs document average 25px",
+      "confidence": 0.95
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=130 (dominant margin ~75px)",
+      "confidence": 0.78
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=492 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=792 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=159 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=233 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=413 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=593 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=382 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=565 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=463 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=715 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=969 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=453 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=959 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=862 (dominant margin ~75px)",
+      "confidence": 0.85
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=124 (dominant margin ~75px)",
+      "confidence": 0.74
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=10 (dominant margin ~75px)",
+      "confidence": 0.82
+    },
+    {
+      "type": "layout",
+      "message": "Alignment break: isolated text block at x=820 (dominant margin ~75px)",
+      "confidence": 0.85
+    }
+  ],
+  "extracted_text": [
+    {
+      "text": "24305523",
+      "x": 130,
+      "y": 135,
+      "flag": null
+    },
+    {
+      "text": "8 @fujb ~wfd",
+      "x": 492,
+      "y": 205,
+      "flag": null
+    },
+    {
+      "text": "GOVERNMENT OF KARNATAKA",
+      "x": 399,
+      "y": 231,
+      "flag": null
+    },
+    {
+      "text": "#oflz WjC 3ocd 36z3,3880@roF0 3boco,  joneodo",
+      "x": 266,
+      "y": 260,
+      "flag": null
+    },
+    {
+      "text": "Karnataka School Examination and Assessment Board,Bengaluru",
+      "x": 251,
+      "y": 293,
+      "flag": null
+    },
+    {
+      "text": "P040735090",
+      "x": 934,
+      "y": 323,
+      "flag": null
+    },
+    {
+      "text": "E837l Stl Jinn _3",
+      "x": 274,
+      "y": 336,
+      "flag": null
+    },
+    {
+      "text": "Marks Stalement Cum € ertificate",
+      "x": 550,
+      "y": 330,
+      "flag": null
+    },
+    {
+      "text": "040735098",
+      "x": 929,
+      "y": 334,
+      "flag": null
+    },
+    {
+      "text": "#1fvm ddoodzexofod) QJco 33Fc3do 303r Uoxioqarttooncb3Cz EzorSeed;0L",
+      "x": 73,
+      "y": 372,
+      "flag": null
+    },
+    {
+      "text": "This is to certify that the below mentioned candidate has passed the Second Year Pre",
+      "x": 77,
+      "y": 421,
+      "flag": null
+    },
+    {
+      "text": "University Examination",
+      "x": 838,
+      "y": 412,
+      "flag": null
+    },
+    {
+      "text": "[ioro3to 36.3 /Register No : 20249473316",
+      "x": 73,
+      "y": 460,
+      "flag": null
+    },
+    {
+      "text": "3zfiYear",
+      "x": 680,
+      "y": 460,
+      "flag": null
+    },
+    {
+      "text": "2024",
+      "x": 792,
+      "y": 460,
+      "flag": null
+    },
+    {
+      "text": "82 @F U7 / Candidale Type",
+      "x": 680,
+      "y": 496,
+      "flag": null
+    },
+    {
+      "text": "REGULAR",
+      "x": 920,
+      "y": 492,
+      "flag": null
+    },
+    {
+      "text": "2p33",
+      "x": 74,
+      "y": 508,
+      "flag": null
+    },
+    {
+      "text": "Medium",
+      "x": 159,
+      "y": 515,
+      "flag": null
+    },
+    {
+      "text": "ENGLISH",
+      "x": 233,
+      "y": 506,
+      "flag": null
+    },
+    {
+      "text": "Exrfoo #4* | Cundidatc $ Namc",
+      "x": 72,
+      "y": 554,
+      "flag": null
+    },
+    {
+      "text": "PAVITRA SHIVAMURTI ADUR",
+      "x": 358,
+      "y": 548,
+      "flag": null
+    },
+    {
+      "text": "Socob Zvo",
+      "x": 69,
+      "y": 603,
+      "flag": null
+    },
+    {
+      "text": "Father\"$ Nome",
+      "x": 191,
+      "y": 605,
+      "flag": null
+    },
+    {
+      "text": "SHIVAMURTI Adur",
+      "x": 310,
+      "y": 600,
+      "flag": null
+    },
+    {
+      "text": "Dobo  #7d",
+      "x": 71,
+      "y": 652,
+      "flag": null
+    },
+    {
+      "text": "Mother' $ Namc",
+      "x": 199,
+      "y": 655,
+      "flag": null
+    },
+    {
+      "text": "CHANNAMMA SHIVAMURTI ADUR",
+      "x": 321,
+      "y": 646,
+      "flag": null
+    },
+    {
+      "text": "Oori / Gender",
+      "x": 66,
+      "y": 700,
+      "flag": null
+    },
+    {
+      "text": "FEMALE",
+      "x": 187,
+      "y": 696,
+      "flag": null
+    },
+    {
+      "text": "028 Cota",
+      "x": 413,
+      "y": 735,
+      "flag": null
+    },
+    {
+      "text": "3acrny Zor / 0242423",
+      "x": 593,
+      "y": 725,
+      "flag": null
+    },
+    {
+      "text": "Llyino",
+      "x": 909,
+      "y": 725,
+      "flag": null
+    },
+    {
+      "text": "Thcon' Eraminiation",
+      "x": 382,
+      "y": 746,
+      "flag": null
+    },
+    {
+      "text": "Pracucal Lxuniinatlon",
+      "x": 565,
+      "y": 747,
+      "flag": null
+    },
+    {
+      "text": "Intemal Anommcni",
+      "x": 699,
+      "y": 745,
+      "flag": null
+    },
+    {
+      "text": "Tolal Mah",
+      "x": 911,
+      "y": 739,
+      "flag": null
+    },
+    {
+      "text": "ro= Bo8ro",
+      "x": 340,
+      "y": 770,
+      "flag": null
+    },
+    {
+      "text": "NSkS eozndj",
+      "x": 463,
+      "y": 771,
+      "flag": null
+    },
+    {
+      "text": "no3 Oounc)",
+      "x": 592,
+      "y": 768,
+      "flag": null
+    },
+    {
+      "text": "7eat",
+      "x": 715,
+      "y": 767,
+      "flag": null
+    },
+    {
+      "text": "7ea",
+      "x": 845,
+      "y": 765,
+      "flag": null
+    },
+    {
+      "text": "Nei*e2nf]",
+      "x": 969,
+      "y": 763,
+      "flag": null
+    },
+    {
+      "text": "Mat Marks",
+      "x": 339,
+      "y": 791,
+      "flag": null
+    },
+    {
+      "text": "Mlarks Oblained",
+      "x": 453,
+      "y": 789,
+      "flag": null
+    },
+    {
+      "text": "Mac Marks",
+      "x": 591,
+      "y": 787,
+      "flag": null
+    },
+    {
+      "text": "Marks Obtained",
+      "x": 703,
+      "y": 785,
+      "flag": null
+    },
+    {
+      "text": "Alax Marks",
+      "x": 843,
+      "y": 783,
+      "flag": null
+    },
+    {
+      "text": "Narks Obtamnad",
+      "x": 959,
+      "y": 781,
+      "flag": null
+    },
+    {
+      "text": "Pana",
+      "x": 143,
+      "y": 795,
+      "flag": null
+    },
+    {
+      "text": "Lmidptf",
+      "x": 185,
+      "y": 795,
+      "flag": null
+    },
+    {
+      "text": "80",
+      "x": 359,
+      "y": 831,
+      "flag": null
+    },
+    {
+      "text": "79",
+      "x": 482,
+      "y": 828,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 610,
+      "y": 826,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 732,
+      "y": 822,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 862,
+      "y": 820,
+      "flag": null
+    },
+    {
+      "text": "99",
+      "x": 999,
+      "y": 819,
+      "flag": null
+    },
+    {
+      "text": "KANNADA",
+      "x": 88,
+      "y": 834,
+      "flag": null
+    },
+    {
+      "text": "80",
+      "x": 359,
+      "y": 873,
+      "flag": null
+    },
+    {
+      "text": "66",
+      "x": 482,
+      "y": 870,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 611,
+      "y": 869,
+      "flag": null
+    },
+    {
+      "text": "19",
+      "x": 734,
+      "y": 864,
+      "flag": null
+    },
+    {
+      "text": "10u",
+      "x": 865,
+      "y": 863,
+      "flag": null
+    },
+    {
+      "text": "85",
+      "x": 999,
+      "y": 861,
+      "flag": null
+    },
+    {
+      "text": "ENGLISH",
+      "x": 86,
+      "y": 880,
+      "flag": null
+    },
+    {
+      "text": "P-I #od3n?",
+      "x": 124,
+      "y": 908,
+      "flag": null
+    },
+    {
+      "text": "Parf-[I Optionals",
+      "x": 145,
+      "y": 935,
+      "flag": null
+    },
+    {
+      "text": "70",
+      "x": 358,
+      "y": 980,
+      "flag": null
+    },
+    {
+      "text": "58",
+      "x": 480,
+      "y": 980,
+      "flag": null
+    },
+    {
+      "text": "30",
+      "x": 611,
+      "y": 979,
+      "flag": null
+    },
+    {
+      "text": "30",
+      "x": 735,
+      "y": 977,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 868,
+      "y": 972,
+      "flag": null
+    },
+    {
+      "text": "88",
+      "x": 1004,
+      "y": 970,
+      "flag": null
+    },
+    {
+      "text": "PH YSICS",
+      "x": 82,
+      "y": 988,
+      "flag": null
+    },
+    {
+      "text": "70",
+      "x": 358,
+      "y": 1024,
+      "flag": null
+    },
+    {
+      "text": "63",
+      "x": 482,
+      "y": 1022,
+      "flag": null
+    },
+    {
+      "text": "30",
+      "x": 608,
+      "y": 1020,
+      "flag": null
+    },
+    {
+      "text": "30",
+      "x": 736,
+      "y": 1018,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 868,
+      "y": 1016,
+      "flag": null
+    },
+    {
+      "text": "93",
+      "x": 1007,
+      "y": 1015,
+      "flag": null
+    },
+    {
+      "text": "CHEMISTRY",
+      "x": 81,
+      "y": 1028,
+      "flag": null
+    },
+    {
+      "text": "MATHEMATICS",
+      "x": 80,
+      "y": 1069,
+      "flag": null
+    },
+    {
+      "text": "80",
+      "x": 356,
+      "y": 1068,
+      "flag": null
+    },
+    {
+      "text": "77",
+      "x": 482,
+      "y": 1066,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 613,
+      "y": 1067,
+      "flag": null
+    },
+    {
+      "text": "20",
+      "x": 737,
+      "y": 1065,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 870,
+      "y": 1060,
+      "flag": null
+    },
+    {
+      "text": "97",
+      "x": 1008,
+      "y": 1058,
+      "flag": null
+    },
+    {
+      "text": "BIOLOGY",
+      "x": 77,
+      "y": 1116,
+      "flag": null
+    },
+    {
+      "text": "70",
+      "x": 356,
+      "y": 1112,
+      "flag": null
+    },
+    {
+      "text": "66",
+      "x": 482,
+      "y": 1112,
+      "flag": null
+    },
+    {
+      "text": "30",
+      "x": 612,
+      "y": 1110,
+      "flag": null
+    },
+    {
+      "text": "30",
+      "x": 738,
+      "y": 1108,
+      "flag": null
+    },
+    {
+      "text": "100",
+      "x": 872,
+      "y": 1106,
+      "flag": null
+    },
+    {
+      "text": "96",
+      "x": 1011,
+      "y": 1105,
+      "flag": null
+    },
+    {
+      "text": "~44eoeriso / Tatal Marks =",
+      "x": 76,
+      "y": 1164,
+      "flag": null
+    },
+    {
+      "text": "600",
+      "x": 876,
+      "y": 1158,
+      "flag": null
+    },
+    {
+      "text": "558",
+      "x": 1002,
+      "y": 1156,
+      "flag": null
+    },
+    {
+      "text": "ZzzLl; Boanco (013roo)",
+      "x": 74,
+      "y": 1206,
+      "flag": null
+    },
+    {
+      "text": "Total Mark \" (btuined (In words)",
+      "x": 75,
+      "y": 1239,
+      "flag": null
+    },
+    {
+      "text": "FIVE FIVE EIGHT",
+      "x": 312,
+      "y": 1228,
+      "flag": null
+    },
+    {
+      "text": "ZzCCes",
+      "x": 69,
+      "y": 1267,
+      "flag": null
+    },
+    {
+      "text": "0",
+      "x": 10,
+      "y": 1260,
+      "flag": null
+    },
+    {
+      "text": "Cluss Oblained",
+      "x": 72,
+      "y": 1292,
+      "flag": null
+    },
+    {
+      "text": "DISTINCTION",
+      "x": 212,
+      "y": 1292,
+      "flag": null
+    },
+    {
+      "text": "D3e, #zone)",
+      "x": 69,
+      "y": 1329,
+      "flag": null
+    },
+    {
+      "text": "Jh03zo, KLES PU COLLEGE,HANGAL,HAVERI DT 681104",
+      "x": 205,
+      "y": 1329,
+      "flag": null
+    },
+    {
+      "text": "College Details",
+      "x": 66,
+      "y": 1353,
+      "flag": null
+    },
+    {
+      "text": "KSENESENKSENKSE EKSHEUKSENEKSENEKSENEKSEEEXSEMESEMEEES",
+      "x": 60,
+      "y": 1383,
+      "flag": null
+    },
+    {
+      "text": "EIB",
+      "x": 927,
+      "y": 1384,
+      "flag": null
+    },
+    {
+      "text": "Matuubn",
+      "x": 820,
+      "y": 1447,
+      "flag": null
+    },
+    {
+      "text": "05'8d",
+      "x": 866,
+      "y": 1512,
+      "flag": null
+    },
+    {
+      "text": "038CjZF",
+      "x": 49,
+      "y": 1525,
+      "flag": null
+    },
+    {
+      "text": "YLAR OF RLSULT",
+      "x": 50,
+      "y": 1548,
+      "flag": null
+    },
+    {
+      "text": "2024",
+      "x": 204,
+      "y": 1548,
+      "flag": null
+    },
+    {
+      "text": "Chairperson",
+      "x": 842,
+      "y": 1538,
+      "flag": null
+    }
+  ]
+}
